@@ -1,0 +1,32 @@
+.navbar {
+    background-color: var(--a-ivory);
+    border-bottom: 1px solid var(--a-stone);
+    min-height: 55px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.navbar .container-fluid {
+    min-height: 55px;
+    align-items: center;
+}
+
+.logo {
+    text-decoration: none;
+    font-family: "CormorantGaramond", sans-serif;
+    color: var(--a-charcoal);
+    transition: color 0.2s ease;
+}
+
+.logo:hover {
+    color: var(--a-graphite);
+}
+
+.a-n-link {
+    color: var(--a-charcoal);
+    transition: color 0.2s ease;
+}
+
+.a-n-link:hover {
+    color: var(--a-graphite);
+}

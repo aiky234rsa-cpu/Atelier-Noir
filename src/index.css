@@ -1,0 +1,135 @@
+@font-face {
+    font-family: "CormorantGaramond";
+    src: url("assets/fonts/CormorantGaramond-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "CormorantGaramond";
+    src: url("assets/fonts/CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Manrope";
+    src: url("assets/fonts/Manrope-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: "CormorantGaramond", sans-serif !important;
+}
+
+body {
+    font-family: "Manrope", sans-serif !important;
+}
+
+:root {
+    --a-ivory: #F4F2ED;
+    --a-stone: #D9D5CC;
+    --a-concrete: #A49E91;
+    --a-graphite: #343632;
+    --a-charcoal: #191B19;
+}
+
+.a-ivory {
+    color: var(--a-ivory);
+}
+
+.a-stone {
+    color: var(--a-stone);
+}
+
+.a-concrete {
+    color: var(--a-concrete);
+}
+
+.a-graphite {
+    color: var(--a-graphite);
+}
+
+.a-charcoal {
+    color: var(--a-charcoal);
+}
+
+.a-ivory-bg {
+    background-color: var(--a-ivory);
+}
+
+.a-stone-bg {
+    background-color: var(--a-stone);
+}
+
+.a-charcoal-bg {
+    background-color: var(--a-charcoal);
+}
+
+.a-graphite-bg {
+    background-color: var(--a-graphite);
+}
+
+.a-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--a-charcoal);
+    color: var(--a-stone);
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.a-btn:hover {
+    transform: translateY(5px);
+}
+
+.bg-1 {
+    background-image: url("./assets/vis/arc-bg.jfif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.bg-2 {
+    background-image: url("./assets/vis/arc-bg2.jfif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.blur {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+ul {
+    list-style: none;
+    padding: 0 !important;
+    margin: 0;
+}
+
+.a-link {
+    text-decoration: none;
+    color: var(--a-stone);
+    transition: color 0.2s ease;
+}
+
+.a-link:hover {
+    color: var(--a-concrete);
+}
+
+.auto-w {
+    width: 50%;
+}
+
+@media (max-width: 768px) {
+    .auto-w {
+        width: 100%;
+    }
+}
