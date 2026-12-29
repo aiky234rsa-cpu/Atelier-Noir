@@ -236,7 +236,7 @@ function Projects() {
                         <div className="row g-3 g-lg-4">
                             {filtered.map((project, index) => (
                                 <div className="col-lg-4 col-6" key={index} onClick={() => openModal(project)}>
-                                    <div className="img-container">
+                                    <div className="image-container">
                                         <img src={project.image} alt={project.name} />
                                     </div>
                                 </div>

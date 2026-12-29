@@ -6,7 +6,7 @@
     padding-bottom: 0;
 }
 
-.navbar .container-fluid {
+.navbar .container {
     min-height: 55px;
     align-items: center;
 }
